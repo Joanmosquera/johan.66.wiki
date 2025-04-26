@@ -1,6 +1,6 @@
-1.INTRODUCTION
-1. Introducción  
- 1.1 Propósito  
+
+## 1. Introducción  
+### 1.1 Propósito  
 Este documento especifica los requisitos para la **Plataforma de Gestión de Inventario**, un sistema diseñado para:  
 - Digitalizar el control de stock en tiempo real.  
 - Gestionar proveedores y órdenes de compra.  
@@ -14,7 +14,7 @@ Este documento especifica los requisitos para la **Plataforma de Gestión de Inv
 
 ---
 
- 1.2 Convenciones de Documentos  
+### 1.2 Convenciones de Documentos  
 | **Elemento**               | **Convención**                                  |  
 |----------------------------|-----------------------------------------------|  
 | Prioridades                | `Alta (H)`, `Media (M)`, `Baja (B)`           |  
@@ -34,7 +34,7 @@ Este documento especifica los requisitos para la **Plataforma de Gestión de Inv
 
 ---
 
- 1.4 Alcance del Producto  
+### 1.4 Alcance del Producto  
 **Objetivos Principales**:  
 - Reducir errores humanos en el inventario en un 90%.  
 - Acortar el tiempo de reposición de stock a 24-48 horas.  
