@@ -55,19 +55,3 @@ Este documento especifica los requisitos para la **Plataforma de Gestión de Inv
 | API Proveedores (Ejemplo: SAP)      | v4.2        | [Documentación API](#)                |  
 
 ---
-
-## 2. Descripción General  
-### 2.1 Perspectiva del Producto  
-**Contexto**:  
-- **Reemplazo** del sistema legacy basado en hojas de cálculo y registros físicos.  
-- **Interoperabilidad**:  
-  - Conecta con sistemas ERP externos mediante APIs REST.  
-  - Funciona como subsistema independiente dentro del ecosistema TI de la empresa.  
-
-**Diagrama de Interconexiones**:  
-```mermaid
-graph LR
-  A[Plataforma Inventario] --> B[(Base de Datos)]
-  A --> C[ERP Corporativo]
-  A --> D[Dispositivos Móviles]
-  C --> E[Proveedores Externos]
